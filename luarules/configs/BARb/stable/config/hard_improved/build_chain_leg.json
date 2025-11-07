@@ -1,0 +1,51 @@
+"leggant": {
+	"hub": [[
+		{"unit": "legdeflector", "category": "defence", "offset": {"back": 5},  "priority": "now"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "now"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "now"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"},
+
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"left": 5},  "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"right": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"front": 5}, "priority": "normal"},
+		{"unit": "legnanotc",   "category": "nano",    "offset": {"back": 5},  "priority": "normal"}
+	]]
+},

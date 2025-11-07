@@ -20,9 +20,25 @@ local CMD_CAPTURE = CMD.CAPTURE
 
 function gadget:AllowCommand(unitID, unitDefID, teamID, cmdID, cmdParams, cmdOptions)
 	-- accepts: CMD.CAPTURE
-	local targetTeamID = Spring.GetUnitTeam(cmdParams[1])
-	local isDead = select(4, Spring.GetTeamInfo(targetTeamID))
-	if Spring.GetUnitAllyTeam(unitID) == Spring.GetUnitAllyTeam(cmdParams[1]) and not isDead and not Spring.GetTeamLuaAI(targetTeamID) then
+	if not cmdParams or not cmdParams[1] then
+		return true
+	end
+	
+	local targetUnitID = cmdParams[1]
+	local targetTeamID = Spring.GetUnitTeam(targetUnitID)
+	
+	-- Check if target unit exists and has a valid team
+	if not targetTeamID then
+		return true
+	end
+	
+	local targetTeamInfo = Spring.GetTeamInfo(targetTeamID)
+	if not targetTeamInfo then
+		return true
+	end
+	
+	local isDead = select(4, targetTeamInfo)
+	if Spring.GetUnitAllyTeam(unitID) == Spring.GetUnitAllyTeam(targetUnitID) and not isDead and not Spring.GetTeamLuaAI(targetTeamID) then
 		return false
 	end
 	return true

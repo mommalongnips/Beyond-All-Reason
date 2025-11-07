@@ -1,0 +1,61 @@
+TROUBLESHOOTING: hard_improved Profile Not Showing in Dropdown
+================================================================
+
+Issue: The "hard_improved" profile does not appear in the BARb AI profile dropdown.
+
+Where Profiles Are Defined:
+---------------------------
+BARb (Circuit AI) is a native C++ AI system. The profile discovery happens in the engine code (C++), not in Lua scripts. The engine scans the following directory for available profiles:
+
+  luarules/configs/BARb/stable/script/
+
+Each subdirectory in this folder (e.g., "easy", "medium", "hard", "hard_aggressive") represents a profile. The engine looks for an "init.as" file in each subdirectory.
+
+Current Structure:
+------------------
+✅ Config folder exists: luarules/configs/BARb/stable/config/hard_improved/
+✅ Script folder exists: luarules/configs/BARb/stable/script/hard_improved/
+✅ init.as file exists and is correct
+✅ All required files match the structure of "hard_aggressive"
+
+Possible Solutions:
+------------------
+
+1. FULL RESTART REQUIRED:
+   - Completely close the game application
+   - Restart the game (not just reload)
+   - The engine scans directories on startup and may cache results
+
+2. MANUAL PROFILE ENTRY:
+   - When setting up the AI, try typing "hard_improved" directly in the profile field
+   - Some AI interfaces allow manual entry even if the profile isn't in the dropdown
+
+3. CLEAR CACHE:
+   - The engine may cache the profile list
+   - Try deleting any cache files or restarting
+
+4. VERIFY FILE ACCESS:
+   - Ensure the game has read access to the script folder
+   - Check that all files are not corrupted
+
+5. CHECK ENGINE VERSION:
+   - Some engine versions may have different profile discovery mechanisms
+   - Ensure you're using a version that supports dynamic profile discovery
+
+6. ALTERNATIVE: Use hard_aggressive and modify:
+   - If the dropdown system doesn't support new profiles, you could temporarily
+     modify the hard_aggressive config instead (but this affects the original)
+
+Technical Notes:
+---------------
+- The profile name comes from the folder name: "hard_improved"
+- The engine matches script/ folder names to config/ folder names
+- If the C++ code has a whitelist, new profiles won't appear until the engine
+  is updated to include them
+- The init.as file must be in: script/<profile_name>/init.as
+- The config files must be in: config/<profile_name>/
+
+Since we can't modify the C++ engine code, if the profile still doesn't appear
+after a full restart, it may require an engine update or the profile might
+need to be added to a whitelist in the source code.
+
